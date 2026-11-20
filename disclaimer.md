@@ -4,15 +4,15 @@ title: Health and Safety Disclaimer
 permalink: /disclaimer/
 ---
 
-# RepSearch Health and Safety Disclaimer
+# Gainora Health and Safety Disclaimer
 
-_Last updated: October 5, 2026._
+_Last updated: November 20, 2026._
 
-RepSearch is a workout-tracking and comparison app. It is not a medical service. This page is part of the [RepSearch Terms of Use](../terms/).
+Gainora is a workout-tracking and comparison app. It is not a medical service. This page is part of the [Gainora Terms of Use](../terms/).
 
 ## Not medical advice
 
-RepSearch does not provide medical advice, diagnosis, or treatment, and nothing in the app replaces a doctor, physiotherapist, or other qualified professional. Do not use a number, a standing, a program, or a comment in RepSearch to make a decision about your health.
+Gainora does not provide medical advice, diagnosis, or treatment, and nothing in the app replaces a doctor, physiotherapist, or other qualified professional. Do not use a number, a standing, a program, or a comment in Gainora to make a decision about your health.
 
 ## Before you train
 
@@ -43,12 +43,12 @@ In an emergency, call your local emergency number.
 
 ## Programs and workouts
 
-Programs and workouts in Discover are written and published by members. Their reasoning is the creator's own. RepSearch does not review them for safety, does not check that they suit your experience, health, or equipment, and does not recommend one over another. Adjust or stop any program when you need to.
+Members write and publish programs and workouts in Discover, and their reasoning is the creator's own. Gainora also publishes a few starter programs from its own @gainora account. They are general training templates, not advice for any condition. Gainora does not review member programs for safety, does not check that any program, including its own, suits your experience, health, or equipment, and does not recommend one over another. Adjust or stop any program when you need to.
 
 ## Bodyweight
 
-Bodyweight you enter is used only to place your lifts in a bodyweight-relative class and to show your own trend. RepSearch does not give weight, diet, or nutrition advice.
+Bodyweight you enter is used only to place your lifts in a bodyweight-relative class, to judge your records on bodyweight exercises, to choose the group your own standing is compared within (and, if you opt into benchmark contribution, which groups your lifts count in), and to show your own trend. Gainora does not give weight, diet, or nutrition advice.
 
 ## Contact
 
-Questions: tomer.feitel@gmail.com
+Questions: repsearch.app@gmail.com

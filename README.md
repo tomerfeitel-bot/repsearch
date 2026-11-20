@@ -1,6 +1,6 @@
-# RepSearch public pages
+# Gainora public pages
 
-The landing page and legal pages for RepSearch, served by GitHub Pages.
+The landing page and legal pages for Gainora, served by GitHub Pages.
 
 This repository is generated. The text is edited in the app repository
 (`docs/privacy-policy.md`, `docs/terms-of-use.md`, `docs/health-disclaimer.md`,
