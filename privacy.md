@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Gainora Privacy Policy
 
-_Last updated: November 20, 2026._
+_Last updated: December 8, 2026._
 
 Gainora is a workout-tracking and training-comparison app for adults on iOS and Android. This policy explains what we collect, why we use it, and the controls available to you.
 
@@ -53,7 +53,7 @@ We do not use your data for advertising, sell it, or make decisions about you th
 
 Supabase provides authentication and the hosted database; the Gainora API, hosted on Northflank, enforces authorization and visibility. Both run in the United Kingdom. Transport uses HTTPS. Push alerts are delivered through Expo's push service and the Apple and Google notification services. App updates are downloaded from Expo's update service, which receives the app and device version information it needs to serve the right update, a random identifier for the installation, and the request's IP address. Server error reports and app crash reports may be processed by Sentry. Creating an account, signing in with a password, asking for a password-reset or verification email, and confirming your password before account deletion may each show an anti-bot check from hCaptcha, which processes your IP address and device signals to tell people from automated requests. Verification and password-reset emails are sent through Supabase or an email delivery provider. When a member files a report, our team chat receives an alert naming only the kind of item reported. These providers act on our behalf and are not permitted to use your data for their own purposes.
 
-On-device sessions use platform secure storage. Optional Face ID, Touch ID, or fingerprint app lock is evaluated by the device; Gainora receives only success or failure. If you use Siri or Shortcuts with Gainora, the app answers from your own data on your device; Apple handles the voice request under its own privacy policy. While your iPhone is locked, Siri answers about the workout in progress, what you logged last time on an exercise, and when you last did an exercise, so they work through AirPods mid-set; how a past workout went, your progress and your records need it unlocked. Turn on the app lock to stop all Siri readouts. On iOS 18 and later, your logged workouts, records and exercises are indexed in Spotlight on your device, along with your next planned workout, so you can search them; the index stays on the device, never includes notes, and can be turned off in You → Settings → Siri.
+On-device sessions use platform secure storage. Optional Face ID, Touch ID, or fingerprint app lock is evaluated by the device; Gainora receives only success or failure. Gainora 1.1.0 and later do not use Siri, Shortcuts or Spotlight; updating from an earlier version deletes the copies of your workouts that version kept on the device for them.
 
 ## Retention
 
