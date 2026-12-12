@@ -6,7 +6,7 @@ permalink: /terms/
 
 # Gainora Terms of Use
 
-_Last updated: November 20, 2026._
+_Last updated: December 11, 2026._
 
 These terms are the agreement between you and Gainora ("Gainora", "we") for using the Gainora app on iOS and Android and the pages on this site. By creating an account or using the app you agree to them. If you do not agree, do not use Gainora.
 
@@ -20,8 +20,8 @@ An account is for one person. Keep your sign-in details to yourself; you are res
 
 Gainora is a workout-tracking, progress-comparison, and training-comparison app. It keeps the training you log, shows your own progress, places it next to privacy-protected groups of other members, and lets members publish and compare programs and workouts.
 
-- **Your numbers are descriptions.** Standings, percentiles, tiers, figures and colors, estimated one-rep maxes, targets, and trends are calculated from sets you logged. Some early readings use estimated starting levels instead of member data, and the app labels them when it does. None of them is a measurement of your health, a prediction, or an instruction to lift a particular load.
-- **Recorded results are descriptions too.** A result on a program page describes what members who ran that version logged. It does not show that the program caused the result, and Gainora does not tell you that one program is better for you than another.
+- **Your numbers are descriptions.** Standings, percentiles, tiers, figures and colors, estimated one-rep maxes, targets, and trends are calculated from sets you logged. Some readings use estimated levels or the progress expected for someone at your level instead of member data, and the app labels them when it does. None of them is a measurement of your health, a prediction, or an instruction to lift a particular load.
+- **Recorded results are descriptions too.** A result on a program page describes what members who ran that version logged, each compared with what was expected for that member. It does not show that the program caused the result, and Gainora does not tell you that one program is better for you than another.
 - **Programs and workouts are written by members.** The structure and the reasoning attached to a published program or workout belong to the member who published it. We do not review them for safety or for whether they suit you.
 
 ## Not medical advice
@@ -34,7 +34,7 @@ You keep ownership of what you log and what you publish. To run the app we need 
 
 - a member who saved a workout you published keeps their copy of its structure, without your performance values;
 - programs and workouts you published, and private ones other members already started, logged or discussed, stay available without your name after you delete your account, so the history members built on them stays intact; and
-- benchmark groups and program summaries are refreshed without your contribution at the next update, not instantly.
+- benchmark groups, program summaries and typical progress levels are refreshed without your contribution at the next update, not instantly.
 
 When you publish a program or workout it becomes a public page tied to a fixed version, with your username as its author. Other people can read it, save it, run it, compare it with other programs, comment on it, and share a link to it. Publish only training you have the right to publish.
 
@@ -42,7 +42,7 @@ Posts to the feed attach to something you earned: a record, a tier, a finished p
 
 ## Benchmark contribution
 
-Contributing to benchmarks is optional, off by default, and separate from logging. If you turn it on, values derived from your workout logs may be included in minimum-size benchmark groups and program summaries as the [Privacy Policy](../privacy/) describes. You can turn it off at any time under You → Settings → Workout benchmarks.
+Contributing to benchmarks is optional, off by default, and separate from logging. If you turn it on, values derived from your workout logs may be included in minimum-size benchmark groups and program summaries, and help set typical progress levels, as the [Privacy Policy](../privacy/) describes. You can turn it off at any time under You → Settings → Workout benchmarks.
 
 ## Community rules
 

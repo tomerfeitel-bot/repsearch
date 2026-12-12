@@ -6,7 +6,7 @@ permalink: /disclaimer/
 
 # Gainora Health and Safety Disclaimer
 
-_Last updated: November 20, 2026._
+_Last updated: December 11, 2026._
 
 Gainora is a workout-tracking and comparison app. It is not a medical service. This page is part of the [Gainora Terms of Use](../terms/).
 
@@ -37,9 +37,9 @@ In an emergency, call your local emergency number.
 ## What the numbers mean
 
 - **Estimated one-rep max** is calculated from a logged set. It is not a tested maximum, and effort, technique, and rep choice all affect it.
-- **Standing, percentile, tier, figure, and color** describe where your logged training sits next to a comparison group or, early on, next to estimated starting levels that the app labels as estimates. They are not a judgement of your health or fitness and not a prediction of what you will lift.
+- **Standing, percentile, tier, figure, and color** describe where your logged training sits next to a comparison group, next to estimated starting levels, or, for momentum, next to the progress expected for someone at your level; the app labels estimates and early reads. They are not a judgement of your health or fitness and not a prediction of what you will lift.
 - **Next-target lines** show what would move your standing. They are arithmetic on your own log, not a recommendation to lift that load.
-- **Recorded results** on a program page describe what members who ran that version logged. They do not show that the program caused the result, and they are not a reason to expect the same.
+- **Recorded results** on a program page describe what members who ran that version logged, each compared with what was expected for that member. They do not show that the program caused the result, and they are not a reason to expect the same.
 
 ## Programs and workouts
 
@@ -47,7 +47,7 @@ Members write and publish programs and workouts in Discover, and their reasoning
 
 ## Bodyweight
 
-Bodyweight you enter is used only to place your lifts in a bodyweight-relative class, to judge your records on bodyweight exercises, to choose the group your own standing is compared within (and, if you opt into benchmark contribution, which groups your lifts count in), and to show your own trend. Gainora does not give weight, diet, or nutrition advice.
+Bodyweight you enter is used only to place your lifts in a bodyweight-relative class, to judge your records on bodyweight exercises, to choose the group your own standing is compared within, to work out the progress expected for you, which your momentum and program runs are judged against (and, if you opt into benchmark contribution, which groups your lifts count in and, in groups of at least 30, typical strength and progress), and to show your own trend. Gainora does not give weight, diet, or nutrition advice.
 
 ## Contact
 

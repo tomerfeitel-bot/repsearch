@@ -6,7 +6,7 @@ permalink: /account-deletion/
 
 # Delete your Gainora account and data
 
-_Last updated: November 8, 2026._
+_Last updated: December 11, 2026._
 
 This page explains how to delete a Gainora account (package `com.repsearch.app`) and its linked data.
 
@@ -27,11 +27,11 @@ Email **repsearch.app@gmail.com** from the address on your account with the subj
 ## What is deleted
 
 - account and authentication records,
-- workouts, sets, records, enrollments and run outcomes,
+- workouts, sets, records, program runs and their results,
 - private and draft programs and workouts that no other member used,
 - bodyweight entries and notification tokens,
 - posts, comments, likes, saves, follow relationships, and comparison partnerships,
-- workout-derived benchmark and program-outcome contributions.
+- workout-derived benchmark and program-result contributions. Typical progress levels are refit without your logs at the next monthly update that passes its checks, or return to the published starting values if too few members remain; until then the levels in use may still reflect your logs. They are figures for groups of at least 30 members and identify no one.
 
 ## What stays, without your name
 
